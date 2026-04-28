@@ -1,0 +1,15 @@
+﻿# Environment variables & secrets
+.env
+.env.*
+*.env
+
+# JSON data files that may contain keys
+unsplash-images.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.code-workspace
